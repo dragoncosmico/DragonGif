@@ -1,0 +1,33 @@
+////////////////////////////////////
+
+dragoncosmico (2026) DragonGif v1.0
+Minimalistic Gif Viewer
+
+////////////////////////////////////
+
+The License is in the Public Domain.
+
+////////////////////////////////////
+
+Installation:
+
+- Extract everything to the final folder.
+- Run MakeDefault.bat (it will add an entry in the explorer context menu and let you set it as default gif viewer)
+
+////////////////////////////////////
+
+Controls:
+
+- Left Click anywhere inside the window and drag with the mouse.
+- Resize from the borders. Aspect ratio will be maintained.
+- Double click enters and exists Fullscreen mode. (in the same screen the window is placed)
+- ESC exits the program.
+
+////////////////////////////////////
+
+And if you want to pay me a coffe: 
+https://paypal.me/dramondetta
+
+////////////////////////////////////
+
+=)
