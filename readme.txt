@@ -20,12 +20,12 @@ Controls:
 
 - Left Click anywhere inside the window and drag with the mouse.
 - Resize from the borders. Aspect ratio will be maintained.
-- Double click enters and exists Fullscreen mode. (in the same screen the window is placed)
+- Double click enters and exits Fullscreen mode. (in the same screen the window is placed)
 - ESC exits the program.
 
 ////////////////////////////////////
 
-And if you want to pay me a coffe: 
+And if you want to pay me a coffee: 
 https://paypal.me/dramondetta
 
 ////////////////////////////////////
