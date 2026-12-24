@@ -21,6 +21,7 @@ Controls:
 - Left Click anywhere inside the window and drag with the mouse.
 - Resize from the borders. Aspect ratio will be maintained.
 - Double click enters and exits Fullscreen mode. (in the same screen the window is placed)
+- In fullscreen mode, S key troggles between Fit from inside/Fit from outside/Expand
 - ESC exits the program.
 
 ////////////////////////////////////
